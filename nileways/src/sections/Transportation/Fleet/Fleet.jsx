@@ -1,3 +1,7 @@
+import privateCarImg from '../../../assets/images/TransportationImgs/private-executive-car.jpg';
+import familyVanImg from '../../../assets/images/TransportationImgs/premium-family-van.jpg';
+import comfortMinibusImg from '../../../assets/images/TransportationImgs/comfort-minibus.jpg';
+import luxuryCoachImg from '../../../assets/images/TransportationImgs/luxury-tour-coach.jpg';
 
 import { useState } from "react";
 import { CheckCircle2, ArrowRight } from "lucide-react";
@@ -21,7 +25,7 @@ const vehicles = [
     price: "$45",
     priceUnit: "Transfer",
     image:
-      "../../../src/assets/images/TransportationImgs/Private-executive-car.jpg",
+      privateCarImg,
     imageAlt: "Private executive luxury car",
   },
   {
@@ -40,7 +44,7 @@ const vehicles = [
     price: "$70",
     priceUnit: "Day",
     image:
-      "../../../src/assets/images/TransportationImgs/premium-family-van.jpg",
+      familyVanImg,
     imageAlt: "Premium family van on a scenic road",
   },
   {
@@ -59,7 +63,7 @@ const vehicles = [
     price: "$110",
     priceUnit: "Day",
     image:
-      "../../../src/assets/images/TransportationImgs/comfort-minibus.jpg",
+      comfortMinibusImg,
     imageAlt: "Comfort minibus traveling along the coast",
   },
   {
@@ -78,7 +82,7 @@ const vehicles = [
     price: "$260",
     priceUnit: "Day",
     image:
-      "../../../src/assets/images/TransportationImgs/Luxury-tour-coach.jpg",
+      luxuryCoachImg,
     imageAlt: "Luxury tour coach near the pyramids",
   },
 ];
