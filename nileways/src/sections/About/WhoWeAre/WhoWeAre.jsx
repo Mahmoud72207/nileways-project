@@ -1,6 +1,6 @@
 import { BookOpen, ShieldCheck, Compass } from "lucide-react";
-import karnakImage from "../../../assets/images/about/karnak-card.png";
-import nileImage from "../../../assets/images/about/nile-card.png";
+import karnakImage from "../../../assets/images/About/Karnak-card.png";
+import nileImage from "../../../assets/images/About/nile-card.png";
 import "./WhoWeAre.css";
 
 function WhoWeAre() {
