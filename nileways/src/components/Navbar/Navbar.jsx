@@ -1,8 +1,7 @@
-
 import Logo from "./logo.png";
 import { useState, useEffect } from "react";
 import { NavLink, Link } from "react-router-dom";
-import { UserRound, Menu, X } from "lucide-react";
+import { UserRound, Menu, X, LogIn } from "lucide-react";
 
 import { supabase } from "../../lib/supabase";
 
@@ -96,9 +95,12 @@ function Navbar() {
             <Link
               to="/login"
               className="navbar-login-btn"
+              aria-label="Log In"
+              title="Log In"
               onClick={closeMenu}
             >
-              LOG IN
+              <span className="login-text">LOG IN</span>
+              <LogIn size={18} strokeWidth={1.75} className="login-icon" />
             </Link>
           )}
 
