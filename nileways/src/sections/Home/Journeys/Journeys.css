@@ -1,0 +1,446 @@
+
+/* =========================
+   JOURNEYS SECTION
+========================= */
+
+.journeys-section {
+  width: 100%;
+  padding: var(--padding-section, 80px) 0;
+  background-color: var(--gold-1);
+  border-bottom: 1px solid #E5CFAC66 ;
+  padding-bottom: 100px;
+}
+
+.journeys-container {
+  width: calc(100% - 80px);
+  max-width: var(--container-width);
+  margin-inline: auto;
+}
+
+/* =========================
+   SECTION HEADER
+========================= */
+
+.journeys-header {
+  max-width: 760px;
+  margin: 0 auto 65px;
+  text-align: center;
+}
+
+.journeys-header h2 {
+  margin: 0 0 14px;
+
+  color: var(--gold-10);
+  font-family: var(--font-heading);
+  font-size: clamp(32px, 3vw, 42px);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.journeys-header p {
+  max-width: 700px;
+  margin-inline: auto;
+
+  color: var(--color-muted, #77736c);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* =========================
+   CARDS GRID
+========================= */
+
+.journeys-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+  align-items: stretch;
+}
+
+/* =========================
+   JOURNEY CARD
+========================= */
+
+.journey-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+
+  overflow: hidden;
+
+  background-color: var(--gold-0);
+  border: 1px solid var(--gold-1);
+  border-radius: var(--radius-lg, 18px);
+
+  box-shadow: 0 2px 5px rgba(40, 30, 10, 0.04);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.journey-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(40, 30, 10, 0.09);
+}
+
+/* =========================
+   IMAGE
+========================= */
+
+.journey-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 290px;
+  overflow: hidden;
+}
+
+.journey-image {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 0.5s ease;
+}
+
+.journey-card:hover .journey-image {
+  transform: scale(1.04);
+}
+
+/* =========================
+   RATING
+========================= */
+
+.journey-rating {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+
+  display: flex;
+  align-items: center;
+  gap: 5px;
+
+  padding: 7px 12px;
+
+  color: var(--gold-10);
+  background-color: var(--gold-0);
+
+  border-radius: var(--radius-full, 50px);
+
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.rating-star {
+  color: var(--gold-5);
+  font-size: 15px;
+}
+
+/* =========================
+   CARD BODY
+========================= */
+
+.journey-body {
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 22px 26px 24px;
+}
+
+/* Meta information */
+
+.journey-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  margin-bottom: 18px;
+}
+
+.journey-location,
+.journey-duration {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  color: var(--color-muted, #77736c);
+  font-family: var(--font-body);
+  font-size: 12px;
+}
+
+.meta-icon {
+  color: var(--gold-5);
+  font-size: 16px;
+  line-height: 1;
+}
+
+/* Title */
+
+.journey-title {
+  margin: 0 0 14px;
+
+  color: var(--gold-10);
+  font-family: var(--font-heading);
+  font-size: 27px;
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+/* Description */
+
+.journey-description {
+  margin: 0;
+
+  color: var(--color-muted, #77736c);
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+/* =========================
+   CARD FOOTER
+========================= */
+
+.journey-footer {
+  min-height: 92px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  padding: 18px 26px;
+
+  border-top: 1px solid var(--gold-1);
+}
+
+/* Pricing */
+
+.journey-price {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.price-label {
+  color: var(--color-muted, #77736c);
+  font-family: var(--font-body);
+  font-size: 11px;
+  letter-spacing: 0.5px;
+}
+
+.price-value {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.price-value span {
+  color: var(--gold-10);
+  font-family: var(--font-body);
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.price-value small {
+  color: var(--color-muted, #77736c);
+  font-size: 11px;
+}
+
+/* Details link */
+
+.journey-details {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+
+  color: var(--gold-10);
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 600;
+
+  text-decoration: none;
+  white-space: nowrap;
+
+  transition: color 0.2s ease;
+}
+
+.journey-details span {
+  font-size: 19px;
+  transition: transform 0.2s ease;
+}
+
+.journey-details:hover {
+  color: var(--gold-5);
+}
+
+.journey-details:hover span {
+  transform: translateX(4px);
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1024px) {
+  .journeys-container {
+    width: calc(100% - 50px);
+  }
+
+  .journeys-grid {
+    gap: 20px;
+  }
+
+  .journey-image-wrapper {
+    height: 240px;
+  }
+
+  .journey-body {
+    padding: 20px;
+  }
+
+  .journey-title {
+    font-size: 24px;
+  }
+
+  .journey-footer {
+    padding: 16px 20px;
+  }
+
+  .price-value span {
+    font-size: 15px;
+  }
+
+  .journey-details {
+    font-size: 12px;
+  }
+}
+
+/* =========================
+   SMALL TABLET
+========================= */
+
+@media (max-width: 800px) {
+  .journeys-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .journey-card:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .journey-card:last-child .journey-image-wrapper {
+    height: 300px;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  .journeys-section {
+    padding: 55px 0;
+  }
+
+  .journeys-container {
+    width: calc(100% - 32px);
+  }
+
+  .journeys-header {
+    margin-bottom: 35px;
+  }
+
+  .journeys-header h2 {
+    font-size: 30px;
+  }
+
+  .journeys-header p {
+    font-size: 13px;
+    line-height: 1.75;
+  }
+
+  .journeys-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .journey-card:last-child {
+    grid-column: auto;
+  }
+
+  .journey-image-wrapper,
+  .journey-card:last-child .journey-image-wrapper {
+    height: 240px;
+  }
+
+  .journey-body {
+    padding: 20px;
+  }
+
+  .journey-meta {
+    margin-bottom: 15px;
+  }
+
+  .journey-title {
+    font-size: 25px;
+  }
+
+  .journey-description {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .journey-footer {
+    min-height: 85px;
+    padding: 16px 20px;
+  }
+}
+
+/* =========================
+   EXTRA SMALL MOBILE
+========================= */
+
+@media (max-width: 380px) {
+  .journeys-container {
+    width: calc(100% - 24px);
+  }
+
+  .journey-image-wrapper,
+  .journey-card:last-child .journey-image-wrapper {
+    height: 215px;
+  }
+
+  .journey-footer {
+    gap: 8px;
+    padding-inline: 14px;
+  }
+
+  .price-value span {
+    font-size: 14px;
+  }
+
+  .journey-details {
+    font-size: 11px;
+  }
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .journey-card,
+  .journey-image,
+  .journey-details span {
+    transition: none;
+  }
+}

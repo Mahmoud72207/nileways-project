@@ -1,0 +1,548 @@
+
+/* =========================
+   TRIPS LIST SECTION
+========================= */
+
+.trips-list {
+  width: 100%;
+  padding: 65px 0 75px;
+  background-color: var(--color-cream);
+}
+
+.trips-list__container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 var(--page-padding);
+}
+
+/* =========================
+   SECTION HEADER
+========================= */
+
+.trips-list__header {
+  padding-bottom: 20px;
+  margin-bottom: 30px;
+  border-bottom: 1px solid rgba(88, 65, 25, 0.12);
+}
+
+.trips-list__header h2 {
+  margin: 0 0 5px;
+  color: var(--color-text-dark);
+  font-family: var(--font-heading);
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.trips-list__header p {
+  margin: 0;
+  color: var(--gold-7);
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* =========================
+   TRIPS GRID
+========================= */
+
+.trips-list__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 35px 32px;
+}
+
+/* =========================
+   TRIP CARD
+========================= */
+
+.trip-card {
+  min-width: 0;
+  overflow: hidden;
+
+  border: 1px solid #e9e5dd;
+  border-radius: 16px;
+
+  background-color: var(--color-white);
+
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.025);
+
+  transition:
+    transform var(--transition-normal),
+    box-shadow var(--transition-normal);
+}
+
+.trip-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px rgba(44, 33, 13, 0.09);
+}
+
+/* =========================
+   CARD IMAGE
+========================= */
+
+.trip-card__image-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1.45;
+  overflow: hidden;
+  background-color: var(--gold-1);
+}
+
+.trip-card__image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  transition: transform 0.5s ease;
+}
+
+.trip-card:hover .trip-card__image {
+  transform: scale(1.04);
+}
+
+/* Image Badges */
+
+.trip-card__badges {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+
+  max-width: calc(100% - 30px);
+}
+
+.trip-card__destination-badge,
+.trip-card__category-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 27px;
+  padding: 0 13px;
+
+  border-radius: 999px;
+
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.trip-card__destination-badge {
+  background-color: rgba(35, 32, 27, 0.88);
+  color: var(--color-white);
+}
+
+.trip-card__category-badge {
+  background-color: var(--gold-5);
+  color: var(--gold-10);
+}
+
+/* Rating */
+
+.trip-card__rating {
+  position: absolute;
+  right: 14px;
+  bottom: 12px;
+
+  display: flex;
+  align-items: center;
+  gap: 4px;
+
+  min-height: 25px;
+  padding: 0 9px;
+
+  border-radius: 999px;
+  background-color: var(--color-white);
+  color: var(--gold-10);
+
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.trip-card__rating svg {
+  color: var(--gold-5);
+}
+
+/* =========================
+   CARD CONTENT
+========================= */
+
+.trip-card__content {
+  display: flex;
+  flex-direction: column;
+  padding: 19px 19px 17px;
+}
+
+/* Meta */
+
+.trip-card__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+
+  margin-bottom: 9px;
+
+  color: #928978;
+  font-family: var(--font-body);
+  font-size: 12px;
+}
+
+.trip-card__meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+}
+
+.trip-card__meta svg {
+  flex-shrink: 0;
+}
+
+/* Title */
+
+.trip-card__title {
+  margin: 0 0 9px;
+
+  color: var(--gold-9);
+  font-family: var(--font-heading);
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+/* Description */
+
+.trip-card__description {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+
+  min-height: 42px;
+  margin: 0 0 15px;
+
+  color: #746d60;
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.65;
+}
+
+/* =========================
+   CARD FOOTER
+========================= */
+
+.trip-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+
+  padding-top: 13px;
+  border-top: 1px solid #eeeae3;
+}
+
+.trip-card__price {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.trip-card__price > span {
+  color: #928978;
+  font-family: var(--font-body);
+  font-size: 11px;
+}
+
+.trip-card__price p {
+  margin: 0;
+  color: var(--gold-10);
+  font-family: var(--font-body);
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.trip-card__price strong {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.trip-card__price small {
+  color: #928978;
+  font-size: 11px;
+}
+
+/* View Details */
+
+.trip-card__details {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+
+  color: var(--gold-7);
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* =========================
+   PAGINATION
+========================= */
+
+.trips-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  margin-top: 65px;
+}
+
+.trips-pagination button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 39px;
+  height: 39px;
+  padding: 0 12px;
+
+  border: 1px solid #e8e2d7;
+  border-radius: 10px;
+
+  background-color: transparent;
+  color: #938a78;
+
+  font-family: var(--font-body);
+  font-size: 12px;
+  text-transform: uppercase;
+
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.trips-pagination button:hover:not(:disabled) {
+  border-color: var(--gold-5);
+  color: var(--gold-7);
+}
+
+.trips-pagination .trips-pagination__number {
+  min-width: 39px;
+  padding: 0;
+}
+
+.trips-pagination .trips-pagination__number.active {
+  border-color: #171411;
+  background-color: #171411;
+  color: var(--color-white);
+}
+
+.trips-pagination button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* =========================
+   EMPTY STATE
+========================= */
+
+.trips-list__empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 300px;
+  padding: 40px 20px;
+
+  border: 1px solid #eee8dc;
+  border-radius: 15px;
+
+  background-color: var(--color-white);
+  text-align: center;
+}
+
+.trips-list__empty h3 {
+  margin: 0 0 12px;
+  color: var(--gold-9);
+  font-family: var(--font-heading);
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.trips-list__empty p {
+  max-width: 480px;
+  margin: 0;
+
+  color: #827968;
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* =========================
+   LAPTOP
+========================= */
+
+@media (max-width: 1100px) {
+  .trips-list__grid {
+    gap: 25px 20px;
+  }
+
+  .trip-card__content {
+    padding: 16px 14px;
+  }
+
+  .trip-card__title {
+    font-size: 17px;
+  }
+
+  .trip-card__description {
+    font-size: 12px;
+  }
+
+  .trip-card__destination-badge,
+  .trip-card__category-badge {
+    min-height: 24px;
+    padding: 0 9px;
+    font-size: 9px;
+  }
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 768px) {
+  .trips-list {
+    padding: 45px 0 55px;
+  }
+
+  .trips-list__container {
+    padding: 0 22px;
+  }
+
+  .trips-list__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .trips-list__header h2 {
+    font-size: 26px;
+  }
+
+  .trip-card__image-wrapper {
+    aspect-ratio: 1.35;
+  }
+
+  .trip-card__content {
+    padding: 14px 12px;
+  }
+
+  .trip-card__title {
+    font-size: 16px;
+  }
+
+  .trip-card__meta {
+    font-size: 11px;
+  }
+
+  .trip-card__footer {
+    align-items: flex-start;
+  }
+
+  .trip-card__details {
+    font-size: 9px;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 520px) {
+  .trips-list {
+    padding: 35px 0 45px;
+  }
+
+  .trips-list__container {
+    padding: 0 17px;
+  }
+
+  .trips-list__header {
+    margin-bottom: 22px;
+    padding-bottom: 15px;
+  }
+
+  .trips-list__header h2 {
+    font-size: 23px;
+  }
+
+  .trips-list__header p {
+    font-size: 12px;
+  }
+
+  .trips-list__grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .trip-card__image-wrapper {
+    aspect-ratio: 1.55;
+  }
+
+  .trip-card__content {
+    padding: 16px;
+  }
+
+  .trip-card__title {
+    font-size: 19px;
+  }
+
+  .trip-card__description {
+    font-size: 13px;
+  }
+
+  .trip-card__meta {
+    font-size: 12px;
+  }
+
+  .trip-card__details {
+    font-size: 11px;
+  }
+
+  .trips-pagination {
+    gap: 5px;
+    margin-top: 40px;
+  }
+
+  .trips-pagination button {
+    min-width: 34px;
+    height: 35px;
+    padding: 0 9px;
+    font-size: 10px;
+  }
+
+  .trips-list__empty h3 {
+    font-size: 20px;
+  }
+}
+
+.trip-card__details {
+  text-decoration: none;
+  cursor: pointer;
+}

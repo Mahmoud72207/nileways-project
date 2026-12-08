@@ -1,0 +1,365 @@
+
+/* ============================
+   SHARE EXPERIENCE FORM
+============================ */
+
+.share-experience-section {
+  width: 100%;
+  padding: 40px 0;
+  background: transparent;
+}
+
+.share-experience-container {
+  width: 100%;
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ============================
+   FORM HEADER
+============================ */
+
+.share-experience-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.share-experience-label {
+  display: inline-block;
+  margin-bottom: 14px;
+
+  color: var(--gold-6, #b08232);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.share-experience-header h2 {
+  margin: 0 0 15px;
+
+  color: var(--gold-10, #2c210d);
+  font-family: inherit;
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.share-experience-header p {
+  max-width: 480px;
+  margin: 0 auto;
+
+  color: #777064;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* ============================
+   FORM
+============================ */
+
+.share-experience-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* ============================
+   FORM GROUPS
+============================ */
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.form-group label {
+  color: #3d3321;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* ============================
+   INPUTS & SELECT
+============================ */
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+
+  padding: 14px 16px;
+
+  color: #332a1c;
+  background: #fffdf9;
+
+  border: 1px solid #e7ddcc;
+  border-radius: 12px;
+
+  font-family: inherit;
+  font-size: 14px;
+
+  outline: none;
+
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    background-color 0.25s ease;
+}
+
+.form-group input,
+.form-group select {
+  min-height: 50px;
+}
+
+/* Placeholder */
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #aaa193;
+  font-size: 13px;
+}
+
+/* Focus */
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #c69b4b;
+  background-color: #fff;
+
+  box-shadow: 0 0 0 3px rgba(198, 155, 75, 0.12);
+}
+
+/* Select */
+
+.form-group select {
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23b08232' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  background-size: 16px;
+}
+
+.form-group select option {
+  color: #332a1c;
+  background: #fffdf9;
+}
+
+/* ============================
+   TEXTAREA
+============================ */
+
+.form-group textarea {
+  min-height: 150px;
+  resize: vertical;
+  line-height: 1.8;
+}
+
+.form-group textarea:focus {
+  resize: vertical;
+}
+
+/* ============================
+   CHARACTER COUNT
+============================ */
+
+.review-character-count {
+  align-self: flex-end;
+
+  color: #a49a89;
+  font-size: 12px;
+}
+
+/* ============================
+   SUBMIT BUTTON
+============================ */
+
+.submit-review-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  width: 100%;
+  min-height: 54px;
+  padding: 14px 24px;
+
+  color: #fff;
+  background: linear-gradient(135deg, #b88a3b, #d4aa60);
+
+  border: 1px solid transparent;
+  border-radius: 12px;
+
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
+}
+
+.submit-review-btn:hover {
+  background: linear-gradient(135deg, #a77b2e, #c69b4b);
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 8px 22px rgba(176, 130, 50, 0.2);
+}
+
+.submit-review-btn:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+.submit-review-btn:focus-visible {
+  outline: 2px solid #b08232;
+  outline-offset: 4px;
+}
+
+/* Arrow */
+
+.submit-review-arrow {
+  font-size: 20px;
+  line-height: 1;
+
+  transition: transform 0.25s ease;
+}
+
+.submit-review-btn:hover .submit-review-arrow {
+  transform: translateX(5px);
+}
+
+/* ============================
+   FORM FEEDBACK
+============================ */
+
+.form-feedback {
+  margin: 0;
+  padding: 13px 16px;
+
+  border-radius: 10px;
+
+  font-size: 13px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* Success Message */
+
+.form-feedback.success {
+  color: #386c48;
+  background: #edf6ee;
+  border: 1px solid #c9e4ce;
+}
+
+/* ============================
+   RESPONSIVE - TABLET
+============================ */
+
+@media (max-width: 768px) {
+  .share-experience-section {
+    padding: 30px 0;
+  }
+
+  .share-experience-container {
+    padding: 0 18px;
+  }
+
+  .share-experience-header {
+    margin-bottom: 28px;
+  }
+
+  .share-experience-form {
+    gap: 19px;
+  }
+}
+
+/* ============================
+   RESPONSIVE - MOBILE
+============================ */
+
+@media (max-width: 480px) {
+  .share-experience-section {
+    padding: 20px 0;
+  }
+
+  .share-experience-container {
+    padding: 0 12px;
+  }
+
+  .share-experience-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .share-experience-header h2 {
+    font-size: 28px;
+  }
+
+  .share-experience-header p {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .share-experience-form {
+    gap: 17px;
+  }
+
+  .form-group label {
+    font-size: 12px;
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    padding: 13px;
+    font-size: 13px;
+    border-radius: 10px;
+  }
+
+  .form-group input,
+  .form-group select {
+    min-height: 47px;
+  }
+
+  .form-group textarea {
+    min-height: 130px;
+  }
+
+  .submit-review-btn {
+    min-height: 50px;
+    padding: 12px 18px;
+    font-size: 13px;
+  }
+}
+
+/* ============================
+   REDUCED MOTION
+============================ */
+
+@media (prefers-reduced-motion: reduce) {
+  .form-group input,
+  .form-group select,
+  .form-group textarea,
+  .submit-review-btn,
+  .submit-review-arrow {
+    transition: none;
+  }
+
+  .submit-review-btn:hover,
+  .submit-review-btn:active {
+    transform: none;
+  }
+}

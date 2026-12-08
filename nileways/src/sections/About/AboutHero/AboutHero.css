@@ -1,0 +1,290 @@
+/* =========================================
+   ABOUT HERO
+========================================= */
+
+.about-hero {
+  position: relative;
+  width: 100%;
+  min-height: 650px;
+  height: min(680px, calc(100vh - 80px));
+  overflow: hidden;
+
+  background-image: url("./HeroImage.jpg");
+  background-size: cover;
+  background-position: center 48%;
+  background-repeat: no-repeat;
+}
+
+/* Dark Overlay */
+
+.about-hero-overlay {
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  align-items: center;
+
+  background: linear-gradient(
+    90deg,
+    rgba(18, 16, 12, 0.82) 0%,
+    rgba(18, 16, 12, 0.65) 38%,
+    rgba(18, 16, 12, 0.28) 72%,
+    rgba(18, 16, 12, 0.12) 100%
+  );
+}
+
+/* Content Container */
+
+.about-hero-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 70px;
+}
+
+/* Hero Content */
+
+.about-hero-content {
+  width: 100%;
+  max-width: 760px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* Badge */
+
+.about-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 7px 17px;
+  margin-bottom: 32px;
+
+  border: 1px solid rgba(212, 171, 48, 0.4);
+  border-radius: 50px;
+
+  background: rgba(199, 157, 37, 0.13);
+  color: #d4aa32;
+
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 2px;
+}
+
+/* Badge Dot */
+
+.about-hero-badge-dot {
+  width: 5px;
+  height: 5px;
+  flex-shrink: 0;
+
+  background-color: #d4aa32;
+  border-radius: 50%;
+}
+
+/* Heading */
+
+.about-hero-title {
+  margin: 0;
+
+  color: #fcf9f2;
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(48px, 5vw, 68px);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -1.8px;
+}
+
+/* Decorative Divider */
+
+.about-hero-divider {
+  width: 64px;
+  height: 2px;
+
+  margin: 30px 0 26px;
+
+  background-color: #d4aa32;
+}
+
+/* Description */
+
+.about-hero-description {
+  max-width: 500px;
+  margin: 0;
+
+  color: rgba(252, 249, 242, 0.78);
+
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.8;
+}
+
+/* CTA Button */
+
+.about-hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  min-height: 50px;
+  padding: 0 25px;
+  margin-top: 38px;
+
+  border: 1px solid transparent;
+  border-radius: 11px;
+
+  background-color: #d5ad35;
+  color: #17150f;
+
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.about-hero-button:hover {
+  background-color: #e4bd49;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(213, 173, 53, 0.18);
+}
+
+.about-hero-button:active {
+  transform: translateY(0);
+}
+
+.about-hero-button:focus-visible {
+  outline: 2px solid #fcf9f2;
+  outline-offset: 4px;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+  .about-hero {
+    min-height: 580px;
+    height: 72vh;
+    background-position: center;
+  }
+
+  .about-hero-container {
+    padding: 0 48px;
+  }
+
+  .about-hero-content {
+    max-width: 650px;
+  }
+
+  .about-hero-title {
+    font-size: clamp(46px, 6vw, 60px);
+  }
+
+  .about-hero-description {
+    max-width: 460px;
+    font-size: 15px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .about-hero {
+    min-height: 580px;
+    height: calc(100svh - 70px);
+    max-height: 760px;
+
+    background-position: 57% center;
+  }
+
+  .about-hero-overlay {
+    background: linear-gradient(
+      90deg,
+      rgba(18, 16, 12, 0.78) 0%,
+      rgba(18, 16, 12, 0.62) 65%,
+      rgba(18, 16, 12, 0.4) 100%
+    );
+  }
+
+  .about-hero-container {
+    padding: 0 24px;
+  }
+
+  .about-hero-content {
+    max-width: 100%;
+  }
+
+  .about-hero-badge {
+    padding: 7px 13px;
+    margin-bottom: 25px;
+
+    font-size: 10px;
+    letter-spacing: 1.6px;
+  }
+
+  .about-hero-title {
+    font-size: clamp(39px, 10vw, 48px);
+    line-height: 1.13;
+    letter-spacing: -1px;
+  }
+
+  .about-hero-divider {
+    width: 52px;
+    margin: 25px 0 20px;
+  }
+
+  .about-hero-description {
+    max-width: 360px;
+    font-size: 14px;
+    line-height: 1.75;
+  }
+
+  .about-hero-button {
+    min-height: 48px;
+    padding: 0 19px;
+    margin-top: 30px;
+
+    font-size: 11px;
+    border-radius: 9px;
+  }
+}
+
+/* Small Mobile */
+
+@media (max-width: 380px) {
+  .about-hero {
+    min-height: 540px;
+  }
+
+  .about-hero-container {
+    padding: 0 19px;
+  }
+
+  .about-hero-title {
+    font-size: 36px;
+  }
+
+  .about-hero-description {
+    font-size: 13px;
+  }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .about-hero-button {
+    transition: none;
+  }
+}

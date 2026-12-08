@@ -1,0 +1,361 @@
+
+/* =====================================
+   VEHICLE REQUEST MODAL
+===================================== */
+
+.vehicle-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 20px;
+
+  background: rgba(20, 18, 14, 0.68);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+
+  animation: vehicle-overlay-in 0.2s ease;
+}
+
+.vehicle-modal {
+  position: relative;
+  width: 100%;
+  max-width: 650px;
+  max-height: 90vh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+
+  padding: 34px;
+  border: 1px solid #e8dcc4;
+  border-radius: 12px;
+
+  background: #fbf8ef;
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.25);
+
+  animation: vehicle-modal-in 0.25s ease;
+}
+
+/* Close Button */
+
+.vehicle-modal-close {
+  position: absolute;
+  top: 17px;
+  right: 17px;
+
+  width: 36px;
+  height: 36px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #e8dcc4;
+  border-radius: 50%;
+
+  background: #fffdf8;
+  color: #332b1d;
+
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.vehicle-modal-close:hover {
+  background: #d9b12e;
+  border-color: #d9b12e;
+  color: #17140d;
+  transform: rotate(90deg);
+}
+
+/* Header */
+
+.vehicle-modal-header {
+  padding-right: 30px;
+  margin-bottom: 24px;
+}
+
+.vehicle-modal-eyebrow {
+  display: block;
+  margin-bottom: 9px;
+
+  color: #a47c12;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.vehicle-modal-header h2 {
+  margin: 0 0 9px;
+
+  color: #211e19;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 29px;
+  font-weight: 400;
+}
+
+.vehicle-modal-header p {
+  margin: 0;
+  color: #716b61;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Selected Vehicle */
+
+.vehicle-modal-selected {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  padding: 15px;
+  margin-bottom: 24px;
+
+  border: 1px solid #ebdfc8;
+  border-radius: 7px;
+
+  background: #f6efdf;
+}
+
+.vehicle-modal-car-icon {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 6px;
+  background: #ead9ac;
+  color: #866600;
+}
+
+.vehicle-modal-car-info span {
+  display: block;
+  margin-bottom: 4px;
+
+  color: #a47c12;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+}
+
+.vehicle-modal-car-info h3 {
+  margin: 0 0 4px;
+  color: #211e19;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.vehicle-modal-car-info p {
+  margin: 0;
+  color: #716b61;
+  font-size: 12px;
+}
+
+/* Form Layout */
+
+.vehicle-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px 14px;
+}
+
+.vehicle-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.vehicle-form-full {
+  grid-column: 1 / -1;
+}
+
+.vehicle-form-group label {
+  color: #302a20;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.vehicle-form-group input,
+.vehicle-form-group select,
+.vehicle-form-group textarea {
+  width: 100%;
+  min-height: 43px;
+  padding: 10px 12px;
+
+  border: 1px solid #e3d9c7;
+  border-radius: 5px;
+  outline: none;
+
+  background: #fffdf8;
+  color: #302a20;
+
+  font-family: inherit;
+  font-size: 12px;
+
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.vehicle-form-group textarea {
+  min-height: 85px;
+  resize: vertical;
+}
+
+.vehicle-form-group input::placeholder,
+.vehicle-form-group textarea::placeholder {
+  color: #aaa194;
+}
+
+.vehicle-form-group input:focus,
+.vehicle-form-group select:focus,
+.vehicle-form-group textarea:focus {
+  border-color: #c49a1d;
+  box-shadow: 0 0 0 3px rgba(217, 177, 46, 0.12);
+}
+
+/* Submit */
+
+.vehicle-modal-submit {
+  width: 100%;
+  min-height: 45px;
+  margin-top: 22px;
+  padding: 10px 18px;
+
+  border: 1px solid #d7ae2b;
+  border-radius: 4px;
+
+  background: #d9b12e;
+  color: #17140d;
+
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.vehicle-modal-submit:hover {
+  background: #c49a1d;
+}
+
+.vehicle-modal-note {
+  margin: 11px 0 0;
+  color: #8b8171;
+  font-size: 11px;
+  text-align: center;
+}
+
+/* Success State */
+
+.vehicle-modal-success {
+  padding: 25px 10px 5px;
+  text-align: center;
+}
+
+.vehicle-modal-success-icon {
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 17px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  background: #f1e5c9;
+  color: #99730d;
+}
+
+.vehicle-modal-success h3 {
+  margin: 0 0 10px;
+  color: #211e19;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 23px;
+  font-weight: 400;
+}
+
+.vehicle-modal-success p {
+  max-width: 420px;
+  margin: 0 auto;
+  color: #716b61;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.vehicle-modal-success .vehicle-modal-submit {
+  max-width: 180px;
+}
+
+/* Animations */
+
+@keyframes vehicle-overlay-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes vehicle-modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .vehicle-modal-overlay {
+    padding: 12px;
+  }
+
+  .vehicle-modal {
+    max-height: 94vh;
+    padding: 25px 18px;
+    border-radius: 9px;
+  }
+
+  .vehicle-modal-header h2 {
+    font-size: 25px;
+  }
+
+  .vehicle-form-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .vehicle-form-full {
+    grid-column: auto;
+  }
+
+  .vehicle-modal-selected {
+    padding: 12px;
+  }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .vehicle-modal-overlay,
+  .vehicle-modal {
+    animation: none;
+  }
+
+  .vehicle-modal-close {
+    transition: none;
+  }
+}

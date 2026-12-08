@@ -1,0 +1,104 @@
+:root {
+  /* =========================
+     GOLD COLOR PALETTE
+  ========================= */
+
+  --gold-0: #FFFFFF;
+  --gold-05: #FCF6EC;
+  --gold-1: #F8EDD9;
+  --gold-15: #F5E3C5;
+  --gold-2: #F1DAB2;
+  --gold-3: #E3B565;
+  --gold-4: #E3B565;
+  --gold-5: #D4AF37;
+  --gold-6: #B08232;
+  --gold-7: #846226;
+  --gold-8: #584119;
+  --gold-85: #423113;
+  --gold-9: #2C210D;
+  --gold-95: #1A160B;
+  --gold-10: #000000;
+
+
+  /* =========================
+     BRAND COLORS
+  ========================= */
+
+  --color-primary: var(--gold-5);
+  --color-primary-light: var(--gold-3);
+  --color-primary-dark: var(--gold-6);
+
+  --color-secondary: var(--gold-7);
+  --color-accent: var(--gold-4);
+
+
+  /* =========================
+     BACKGROUNDS
+  ========================= */
+
+  --color-bg: var(--gold-10);
+  --color-bg-secondary: var(--gold-95);
+  --color-bg-card: var(--gold-9);
+
+  --color-white: var(--gold-0);
+  --color-cream: var(--gold-05);
+  --color-section: var(--gold-1);
+
+
+  /* =========================
+     TEXT COLORS
+  ========================= */
+
+  --color-text: var(--gold-0);
+  --color-text-dark: var(--gold-9);
+
+  --color-text-muted: var(--gold-7);
+  --color-text-light: var(--gold-3);
+
+  --color-heading: var(--gold-1);
+
+
+  /* =========================
+     BORDERS
+  ========================= */
+
+  --color-border: var(--gold-8);
+  --color-border-light: var(--gold-7);
+  --color-border-dark: var(--gold-9);
+
+
+  /* =========================
+     TYPOGRAPHY
+  ========================= */
+
+  --font-heading: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-body: "DM Sans", Arial, Helvetica, sans-serif;
+
+
+  /* =========================
+     LAYOUT
+  ========================= */
+
+  --container-width: 1280px;
+  --section-padding: 80px;
+  --page-padding: 35px;
+
+
+  /* =========================
+     BORDER RADIUS
+  ========================= */
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 20px;
+  --radius-full: 999px;
+
+
+  /* =========================
+     TRANSITIONS
+  ========================= */
+
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+}

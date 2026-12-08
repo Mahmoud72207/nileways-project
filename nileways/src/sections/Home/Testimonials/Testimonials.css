@@ -1,0 +1,593 @@
+
+/* ============================
+   TESTIMONIALS SECTION
+============================ */
+
+.testimonials-section {
+  width: 100%;
+  padding: var(--section-padding, 80px) 0;
+  /*background-color: var(--gold-0, #fcf9f1);*/
+  background-color: #F8F5ED;
+}
+
+.testimonials-container {
+  width: calc(100% - 80px);
+  max-width: var(--container-width, 1440px);
+  margin-inline: auto;
+}
+
+/* ============================
+   SECTION HEADER
+============================ */
+
+.testimonials-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.testimonials-header h2 {
+  margin: 0 0 14px;
+  color: var(--gold-10, #2c210d);
+  font-family: var(--font-heading, Georgia, serif);
+  font-size: clamp(32px, 3vw, 46px);
+  font-weight: 400;
+  line-height: 1.3;
+}
+
+.testimonials-header p {
+  margin: 0;
+  color: var(--color-muted, #77736c);
+  font-family: var(--font-body, Arial, sans-serif);
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+/* ============================
+   TESTIMONIALS GRID
+============================ */
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 36px;
+  align-items: stretch;
+}
+
+/* ============================
+   TESTIMONIAL CARD
+============================ */
+
+.testimonial-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: 100%;
+
+  padding: 38px 40px;
+
+  background-color: var(--color-white, #ffffff);
+  border: 1px solid var(--gold-1, #f8eddd);
+  border-radius: var(--radius-lg, 20px);
+
+  box-shadow: 0 2px 4px rgba(40, 30, 10, 0.04);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(40, 30, 10, 0.07);
+}
+
+/* ============================
+   STARS
+============================ */
+
+.testimonial-stars {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+
+  margin-bottom: 20px;
+
+  font-size: 22px;
+  line-height: 1;
+}
+
+.star-filled {
+  color: var(--gold-5, #dca33f);
+}
+
+.star-empty {
+  color: var(--gold-2, #f1dab2);
+}
+
+/* ============================
+   REVIEW TEXT
+============================ */
+
+.testimonial-review {
+  margin: 0;
+  min-height: 150px;
+
+  color: var(--color-dark, #24221e);
+  font-family: var(--font-body, Arial, sans-serif);
+  font-size: 16px;
+  font-style: italic;
+  line-height: 1.8;
+}
+
+/* ============================
+   DIVIDER
+============================ */
+
+.testimonial-divider {
+  width: 100%;
+  height: 1px;
+  flex-shrink: 0;
+
+  background-color: var(--gold-1, #f8eddd);
+  margin: 22px 0;
+}
+
+/* ============================
+   AUTHOR
+============================ */
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: auto;
+}
+
+.testimonial-avatar {
+  width: 54px;
+  height: 54px;
+  flex-shrink: 0;
+
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.testimonial-avatar-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 54px;
+  height: 54px;
+  flex-shrink: 0;
+
+  border-radius: 50%;
+  background-color: var(--gold-2, #f1dab2);
+  color: var(--gold-9, #423113);
+
+  font-family: var(--font-body, Arial, sans-serif);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.testimonial-author-info {
+  min-width: 0;
+}
+
+.testimonial-author-info h3 {
+  margin: 0 0 5px;
+
+  color: var(--gold-10, #2c210d);
+  font-family: var(--font-body, Arial, sans-serif);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.testimonial-author-info p {
+  margin: 0;
+
+  color: var(--color-muted, #77736c);
+  font-family: var(--font-body, Arial, sans-serif);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* ============================
+   LOADING / ERROR / EMPTY
+============================ */
+
+.testimonials-status {
+  width: 100%;
+  text-align: center;
+
+  color: var(--color-muted, #77736c);
+  font-family: var(--font-body, Arial, sans-serif);
+  font-size: 16px;
+
+  padding: 40px 0;
+}
+
+/* ============================
+   SHARE EXPERIENCE CTA
+============================ */
+
+.testimonials-cta {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin-top: 64px;
+}
+
+.share-experience-btn {
+  min-width: 350px;
+  min-height: 72px;
+
+  padding: 18px 32px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+
+  background-color: var(--color-white, #ffffff);
+  border: 1px solid var(--gold-5, #dca33f);
+  border-radius: 14px;
+
+  color: var(--color-dark, #24221e);
+  font-family: var(--font-body, Arial, sans-serif);
+  font-size: 18px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.share-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  color: var(--gold-5, #dca33f);
+  font-size: 22px;
+
+  transition: color 0.3s ease;
+}
+
+.share-experience-btn:hover {
+  background-color: var(--gold-5, #dca33f);
+  color: var(--color-white, #ffffff);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(40, 30, 10, 0.08);
+}
+
+.share-experience-btn:hover .share-icon {
+  color: var(--color-white, #ffffff);
+}
+
+.share-experience-btn:focus-visible {
+  outline: 2px solid var(--gold-6, #b08232);
+  outline-offset: 4px;
+}
+
+/* ============================
+   TABLET - 1024px
+============================ */
+
+@media (max-width: 1024px) {
+  .testimonials-container {
+    width: calc(100% - 50px);
+  }
+
+  .testimonials-header {
+    margin-bottom: 55px;
+  }
+
+  .testimonials-header h2 {
+    font-size: 38px;
+  }
+
+  .testimonials-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .testimonial-card {
+    padding: 30px 26px;
+  }
+
+  .testimonial-review {
+    min-height: 140px;
+    font-size: 15px;
+  }
+}
+
+/* ============================
+   SMALL TABLET - 800px
+============================ */
+
+@media (max-width: 800px) {
+  .testimonials-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .testimonial-review {
+    min-height: auto;
+  }
+}
+
+/* ============================
+   MOBILE - 640px
+============================ */
+
+@media (max-width: 640px) {
+  .testimonials-section {
+    padding: 55px 0;
+  }
+
+  .testimonials-container {
+    width: calc(100% - 32px);
+  }
+
+  .testimonials-header {
+    margin-bottom: 40px;
+  }
+
+  .testimonials-header h2 {
+    font-size: 30px;
+  }
+
+  .testimonials-header p {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .testimonial-card {
+    padding: 26px 22px;
+  }
+
+  .testimonial-stars {
+    font-size: 20px;
+    margin-bottom: 16px;
+  }
+
+  .testimonial-review {
+    min-height: auto;
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .testimonial-divider {
+    margin: 20px 0;
+  }
+
+  .testimonial-avatar,
+  .testimonial-avatar-placeholder {
+    width: 50px;
+    height: 50px;
+  }
+
+  .testimonial-author-info h3 {
+    font-size: 16px;
+  }
+
+  .testimonial-author-info p {
+    font-size: 12px;
+  }
+
+  .testimonials-cta {
+    margin-top: 36px;
+  }
+
+  .share-experience-btn {
+    width: 100%;
+    max-width: 350px;
+    min-width: unset;
+    min-height: 60px;
+
+    padding: 16px 20px;
+    font-size: 16px;
+  }
+}
+
+/* ============================
+   REDUCED MOTION
+============================ */
+
+@media (prefers-reduced-motion: reduce) {
+  .testimonial-card,
+  .share-experience-btn,
+  .share-icon {
+    transition: none;
+  }
+
+  .testimonial-card:hover,
+  .share-experience-btn:hover {
+    transform: none;
+  }
+}
+
+
+/* ============================
+   SHARE EXPERIENCE MODAL
+============================ */
+
+.experience-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 24px;
+
+  background: rgba(20, 18, 14, 0.65);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+
+  animation: modal-overlay-in 0.25s ease;
+}
+
+.experience-modal {
+  position: relative;
+
+  width: 100%;
+  max-width: 620px;
+  max-height: 90vh;
+
+  overflow-y: auto;
+  overscroll-behavior: contain;
+
+  background: var(--gold-0, #fcf9f1);
+  border: 1px solid var(--gold-1, #ead9b9);
+  border-radius: 22px;
+
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.22);
+
+  animation: modal-content-in 0.3s ease;
+}
+
+/* Modal Close Button */
+
+.experience-modal-close {
+  position: sticky;
+  top: 14px;
+  margin-left: auto;
+  margin-right: 14px;
+  margin-top: 14px;
+  z-index: 5;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 42px;
+  height: 42px;
+
+  background: #fff;
+  border: 1px solid var(--gold-1, #ead9b9);
+  border-radius: 50%;
+
+  color: var(--gold-10, #2c210d);
+  font-size: 28px;
+  line-height: 1;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.experience-modal-close:hover {
+  background: var(--gold-5, #dca33f);
+  color: #fff;
+  transform: rotate(90deg);
+}
+
+.experience-modal-close:focus-visible {
+  outline: 2px solid var(--gold-6, #b08232);
+  outline-offset: 3px;
+}
+
+/* Form adjustments inside modal */
+
+.experience-modal .share-experience-section {
+  padding: 10px 35px 40px;
+  background: transparent;
+}
+
+.experience-modal .share-experience-container {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.experience-modal .share-experience-header {
+  margin-bottom: 30px;
+}
+
+.experience-modal .share-experience-header h2 {
+  font-size: clamp(28px, 4vw, 38px);
+}
+
+/* Modal Animations */
+
+@keyframes modal-overlay-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes modal-content-in {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Mobile Modal */
+
+@media (max-width: 600px) {
+  .experience-modal-overlay {
+    padding: 12px;
+    align-items: center;
+  }
+
+  .experience-modal {
+    max-height: 92vh;
+    border-radius: 18px;
+  }
+
+  .experience-modal-close {
+    width: 38px;
+    height: 38px;
+    margin-top: 10px;
+    margin-right: 10px;
+  }
+
+  .experience-modal .share-experience-section {
+    padding: 5px 20px 28px;
+  }
+
+  .experience-modal .share-experience-header {
+    margin-bottom: 25px;
+  }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .experience-modal-overlay,
+  .experience-modal {
+    animation: none;
+  }
+
+  .experience-modal-close {
+    transition: none;
+  }
+}

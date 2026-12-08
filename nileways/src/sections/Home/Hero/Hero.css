@@ -1,0 +1,365 @@
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  min-height: 610px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 90px 0;
+
+  color: var(--gold-0);
+
+  background-color: var(--gold-10);
+
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  
+}
+
+/* =========================
+   HERO CONTENT
+========================= */
+
+.hero-content {
+  width: min(100% - 70px, var(--container-width));
+
+  margin-inline: auto;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* =========================
+   HERO INTRO
+========================= */
+
+.hero-intro {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 58px;
+}
+
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  margin-bottom: 22px;
+
+  color: var(--color-primary);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.hero-eyebrow-dot {
+  width: 7px;
+  height: 7px;
+
+  background-color: var(--color-primary);
+  border-radius: var(--radius-full);
+}
+
+.hero-intro h1 {
+  margin-bottom: 22px;
+
+  color: #FCF9F1;
+  font-family: var(--font-heading);
+  font-size: clamp(40px, 5vw, 66px);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+}
+
+.hero-description {
+  max-width: 590px;
+  margin-inline: auto;
+
+  color: #E5E2DBE5;
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.8;
+}
+
+/* =========================
+   TRIP PLANNER
+========================= */
+
+.trip-planner {
+  width: 100%;
+
+  display: grid;
+  grid-template-columns: 1.1fr 1.1fr 1.1fr 1.15fr;
+  align-items: stretch;
+  gap: 4px;
+
+  padding: 6px;
+
+  background-color: rgba(10, 17, 22, 0.95);
+  border: 1px solid var(--gold-8);
+  border-radius: var(--radius-sm);
+}
+
+/* Planner Fields */
+
+.planner-field {
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 14px 20px;
+
+  background-color: rgba(15, 24, 30, 0.95);
+  border-right: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.planner-field label {
+  color: var(--color-primary);
+  font-family: var(--font-body);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+}
+
+/* Inputs */
+
+.planner-control {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.planner-control input,
+.planner-control select {
+  width: 100%;
+  min-width: 0;
+
+  padding: 0;
+
+  color: var(--gold-1);
+  background: transparent;
+  border: none;
+  outline: none;
+
+  font-family: var(--font-body);
+  font-size: 13px;
+}
+
+.planner-control input::placeholder {
+  color: var(--gold-1);
+  opacity: 0.85;
+}
+
+.planner-control select {
+  appearance: none;
+  cursor: pointer;
+}
+
+.planner-control select option {
+  color: var(--gold-1);
+  background-color: var(--gold-9);
+}
+
+.planner-control input[type="date"] {
+  color-scheme: dark;
+}
+
+.planner-icon {
+  flex-shrink: 0;
+  color: var(--color-primary);
+}
+
+/* Planner Button */
+
+.planner-submit {
+  min-width: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 14px;
+
+  color: var(--gold-9);
+  background-color: var(--color-primary);
+
+  border: none;
+  border-radius: var(--radius-sm);
+
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.7px;
+
+  transition:
+    background-color var(--transition-normal),
+    transform var(--transition-fast);
+}
+
+.planner-submit:hover {
+  background-color: var(--color-primary-light);
+  transform: translateY(-1px);
+}
+
+/* =========================
+   HERO FEATURES
+========================= */
+
+.hero-features {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+
+  margin-top: 28px;
+}
+
+.hero-feature {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  color: rgba(255, 255, 255, 0.76);
+  font-family: var(--font-body);
+  font-size: 11px;
+}
+
+.hero-feature svg {
+  flex-shrink: 0;
+  color: var(--color-primary);
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1024px) {
+  .hero {
+    min-height: 560px;
+    padding: 80px 0;
+  }
+
+  .hero-content {
+    width: calc(100% - 50px);
+  }
+
+  .hero-intro {
+    margin-bottom: 42px;
+  }
+
+  .trip-planner {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .planner-submit {
+    min-height: 55px;
+  }
+
+  .hero-features {
+    gap: 18px;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  .hero {
+    min-height: auto;
+    padding: 75px 0 60px;
+    background-position: center;
+  }
+
+  .hero-content {
+    width: calc(100% - 32px);
+  }
+
+  .hero-intro {
+    margin-bottom: 34px;
+  }
+
+  .hero-eyebrow {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    margin-bottom: 18px;
+  }
+
+  .hero-intro h1 {
+    font-size: clamp(36px, 9vw, 48px);
+    letter-spacing: -0.8px;
+    margin-bottom: 18px;
+  }
+
+  .hero-description {
+    max-width: 420px;
+    font-size: 13px;
+    line-height: 1.75;
+  }
+
+  .trip-planner {
+    grid-template-columns: 1fr;
+    gap: 3px;
+    padding: 5px;
+  }
+
+  .planner-field {
+    min-height: 68px;
+    padding: 14px 16px;
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  }
+
+  .planner-submit {
+    min-height: 52px;
+  }
+
+  .hero-features {
+    width: fit-content;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    margin-top: 24px;
+  }
+
+  .hero-feature {
+    font-size: 10px;
+  }
+}
+
+/* =========================
+   EXTRA SMALL
+========================= */
+
+@media (max-width: 360px) {
+  .hero-content {
+    width: calc(100% - 24px);
+  }
+
+  .hero-intro h1 {
+    font-size: 34px;
+  }
+
+  .planner-field {
+    padding-inline: 12px;
+  }
+}

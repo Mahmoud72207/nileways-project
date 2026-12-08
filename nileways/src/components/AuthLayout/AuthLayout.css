@@ -1,0 +1,51 @@
+
+/* =========================
+   AUTH PAGE
+========================= */
+
+.auth-page {
+  min-height: 100vh;
+  min-height: 100svh;
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 40px 20px;
+
+  background-color: #FCF9F1;
+}
+
+/* =========================
+   AUTH CARD
+========================= */
+
+.auth-card {
+  width: 100%;
+  max-width: 440px;
+
+  padding: 36px 30px;
+
+  background-color: #FFFFFF;
+
+  border-radius: 8px;
+
+  box-shadow:
+    0 2px 5px rgba(0, 0, 0, 0.04),
+    0 5px 15px rgba(0, 0, 0, 0.03);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 480px) {
+  .auth-page {
+    padding: 24px 16px;
+  }
+
+  .auth-card {
+    padding: 30px 22px;
+  }
+}

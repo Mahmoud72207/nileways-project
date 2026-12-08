@@ -1,0 +1,131 @@
+.stays-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 640px;
+  overflow: hidden;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  color: var(--color-white);
+}
+
+.stays-hero__overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(15, 13, 10, 0.88) 0%,
+      rgba(15, 13, 10, 0.64) 38%,
+      rgba(15, 13, 10, 0.22) 75%,
+      rgba(15, 13, 10, 0.1) 100%
+    ),
+    linear-gradient(0deg, rgba(15, 13, 10, 0.35) 0%, transparent 45%);
+}
+
+.stays-hero__content {
+  position: relative;
+  z-index: 1;
+
+  width: 100%;
+  max-width: 900px;
+  margin-left: 6.2%;
+  padding: 90px 0;
+}
+
+.stays-hero__eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  margin-bottom: 20px;
+
+  color: var(--gold-5);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 3.2px;
+}
+
+.stays-hero__eyebrow span {
+  width: 31px;
+  height: 2px;
+  flex-shrink: 0;
+  background-color: var(--gold-5);
+}
+
+.stays-hero__content h1 {
+  margin: 0 0 22px;
+
+  color: var(--color-white);
+  font-family: var(--font-heading);
+  font-size: clamp(42px, 4.4vw, 68px);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -1.8px;
+}
+
+.stays-hero__description {
+  max-width: 580px;
+  margin: 0 0 34px;
+
+  color: rgba(255, 250, 240, 0.85);
+  font-size: clamp(16px, 1.3vw, 20px);
+  line-height: 1.6;
+}
+
+.stays-hero__button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  min-height: 52px;
+  padding: 0 30px;
+
+  border-radius: 5px;
+  background-color: var(--gold-5);
+  color: #17140e;
+
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+
+  transition:
+    background-color var(--transition-normal),
+    transform var(--transition-normal);
+}
+
+.stays-hero__button:hover {
+  background-color: #e5bd43;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 992px) {
+  .stays-hero {
+    min-height: 560px;
+  }
+}
+
+@media (max-width: 600px) {
+  .stays-hero {
+    min-height: 560px;
+  }
+
+  .stays-hero__content {
+    margin: 0;
+    padding: 80px 24px 64px;
+  }
+
+  .stays-hero__button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .desktop-break {
+    display: none;
+  }
+}

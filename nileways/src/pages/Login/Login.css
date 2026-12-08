@@ -1,0 +1,314 @@
+
+/* =========================
+   LOGIN CONTENT
+========================= */
+
+.login-content {
+  width: 100%;
+  font-family: var(--font-body, Arial, sans-serif);
+}
+
+/* =========================
+   BRAND
+========================= */
+
+.login-brand {
+  margin-bottom: 24px;
+
+  text-align: center;
+
+  color: #161410;
+
+  font-family: var(--font-heading, Georgia, serif);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+/* =========================
+   HEADING
+========================= */
+
+.login-heading {
+  margin-bottom: 27px;
+  text-align: center;
+}
+
+.login-heading h1 {
+  margin: 0 0 5px;
+
+  color: #161410;
+
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+.login-heading p {
+  margin: 0;
+
+  color: #898989;
+  font-size: 11px;
+}
+
+/* =========================
+   FORM
+========================= */
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.login-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.login-field label {
+  color: #282621;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.login-field input {
+  width: 100%;
+  height: 40px;
+
+  padding: 0 12px;
+
+  color: #282621;
+  background: #FFFFFF;
+
+  border: 1px solid #EAEAEA;
+  border-radius: 5px;
+
+  outline: none;
+
+  font-family: inherit;
+  font-size: 11px;
+
+  transition: border-color 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+.login-field input::placeholder {
+  color: #B8B8B8;
+}
+
+.login-field input:focus {
+  border-color: #C9A52D;
+  box-shadow: 0 0 0 2px rgba(201, 165, 45, 0.10);
+}
+
+/* =========================
+   PASSWORD
+========================= */
+
+.login-password-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.login-password-wrapper input {
+  padding-right: 42px;
+}
+
+.login-password-toggle {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+
+  transform: translateY(-50%);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+
+  color: #777777;
+  background: transparent;
+  border: none;
+
+  cursor: pointer;
+}
+
+.login-password-toggle:hover {
+  color: #C9A52D;
+}
+
+/* =========================
+   OPTIONS
+========================= */
+
+.login-options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-top: -1px;
+}
+
+.login-remember {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  color: #666666;
+  font-size: 10px;
+
+  cursor: pointer;
+}
+
+.login-remember input {
+  width: 12px;
+  height: 12px;
+
+  margin: 0;
+
+  accent-color: #C9A52D;
+  cursor: pointer;
+}
+
+.login-forgot {
+  padding: 0;
+
+  color: #777777;
+  background: transparent;
+  border: none;
+
+  font-family: inherit;
+  font-size: 10px;
+
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.login-forgot:hover {
+  color: #C9A52D;
+}
+
+/* =========================
+   LOGIN BUTTON
+========================= */
+
+.login-submit {
+  width: 100%;
+  height: 42px;
+
+  margin-top: 1px;
+
+  color: #30250C;
+  background: #D5B333;
+
+  border: none;
+  border-radius: 5px;
+
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: background 0.2s ease,
+              transform 0.2s ease;
+}
+
+.login-submit:hover {
+  background: #C9A52D;
+  transform: translateY(-1px);
+}
+
+/* =========================
+   REGISTER LINK
+========================= */
+
+.login-register {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+
+  margin-top: 23px;
+  padding: 16px 8px;
+
+  background: #FAFAFA;
+  border-radius: 5px;
+
+  color: #777777;
+  font-size: 10px;
+}
+
+.login-register a {
+  color: #282621;
+
+  font-weight: 600;
+  text-decoration: none;
+
+  transition: color 0.2s ease;
+}
+
+.login-register a:hover {
+  color: #C9A52D;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 480px) {
+  .login-brand {
+    margin-bottom: 21px;
+  }
+
+  .login-heading h1 {
+    font-size: 20px;
+  }
+
+  .login-form {
+    gap: 15px;
+  }
+
+  .login-register {
+    margin-top: 20px;
+  }
+}
+
+
+/* =========================
+   LOGIN ERROR
+========================= */
+
+.login-error {
+  margin: -5px 0 0;
+  color: #C0392B;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* =========================
+   DISABLED BUTTON
+========================= */
+
+.login-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+
+.login-error {
+  margin: -5px 0 0;
+  color: #C0392B;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.login-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}

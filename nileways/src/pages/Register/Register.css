@@ -1,0 +1,341 @@
+
+/* =========================
+   REGISTER CONTENT
+========================= */
+
+.register-content {
+  width: 100%;
+}
+
+/* =========================
+   HEADING
+========================= */
+
+.register-heading {
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.register-heading h1 {
+  margin: 0 0 7px;
+
+  color: #161410;
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: -0.7px;
+}
+
+.register-heading p {
+  margin: 0;
+
+  color: #858585;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+/* =========================
+   GOOGLE BUTTON
+========================= */
+
+.register-google-btn {
+  width: 100%;
+  height: 46px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  background: #FFFFFF;
+  border: 1px solid #DDDDDD;
+  border-radius: 8px;
+
+  color: #222222;
+  font-size: 13px;
+  font-weight: 500;
+
+  cursor: pointer;
+  transition: background 0.25s ease, border-color 0.25s ease;
+}
+
+.register-google-btn:hover {
+  background: #FAFAFA;
+  border-color: #C9A227;
+}
+
+.google-icon {
+  font-size: 20px;
+  font-weight: 700;
+  font-family: Arial, sans-serif;
+
+  background: conic-gradient(
+    from -45deg,
+    #4285F4 0deg 90deg,
+    #34A853 90deg 180deg,
+    #FBBC05 180deg 270deg,
+    #EA4335 270deg 360deg
+  );
+
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* =========================
+   DIVIDER
+========================= */
+
+.register-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  margin: 22px 0;
+}
+
+.register-divider span {
+  flex: 1;
+  height: 1px;
+  background: #E2E2E2;
+}
+
+.register-divider p {
+  margin: 0;
+
+  color: #888888;
+  font-size: 12px;
+}
+
+/* =========================
+   REGISTER FORM
+========================= */
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.register-field {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.register-field label {
+  color: #252525;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.register-field input {
+  width: 100%;
+  height: 43px;
+  padding: 0 13px;
+
+  color: #222222;
+  background: transparent;
+
+  border: none;
+  border-bottom: 1px solid #EEEEEE;
+  border-radius: 0;
+  outline: none;
+
+  font-family: inherit;
+  font-size: 13px;
+
+  transition: border-color 0.25s ease;
+}
+
+.register-field input::placeholder {
+  color: #AAAAAA;
+}
+
+.register-field input:focus {
+  border-bottom-color: #C9A227;
+}
+
+/* =========================
+   PASSWORD
+========================= */
+
+.register-password-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.register-password-wrapper input {
+  padding-right: 40px;
+}
+
+.register-password-toggle {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+
+  transform: translateY(-50%);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 4px;
+
+  color: #777777;
+  background: transparent;
+  border: none;
+
+  cursor: pointer;
+}
+
+.register-password-toggle:hover {
+  color: #C9A227;
+}
+
+/* =========================
+   TERMS & CONDITIONS
+========================= */
+
+.register-terms {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+
+  margin-top: 2px;
+
+  color: #555555;
+  font-size: 11px;
+  line-height: 1.6;
+
+  cursor: pointer;
+}
+
+.register-terms input {
+  width: 16px;
+  height: 16px;
+  margin: 1px 0 0;
+
+  flex-shrink: 0;
+  accent-color: #C9A227;
+  cursor: pointer;
+}
+
+/* =========================
+   ERROR
+========================= */
+
+.register-error {
+  margin: -5px 0 0;
+
+  color: #C0392B;
+  font-size: 12px;
+}
+
+/* =========================
+   SUBMIT BUTTON
+========================= */
+
+.register-submit {
+  width: 100%;
+  height: 46px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-top: 2px;
+
+  color: #2C210D;
+  background: #D6B332;
+
+  border: 1px solid #D6B332;
+  border-radius: 8px;
+
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.register-submit:hover {
+  background: #C9A227;
+  border-color: #C9A227;
+  transform: translateY(-1px);
+}
+
+/* =========================
+   LOGIN LINK
+========================= */
+
+.register-login {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+
+  margin-top: 23px;
+
+  color: #858585;
+  font-size: 13px;
+}
+
+.register-login a {
+  color: #161410;
+  font-weight: 600;
+  text-decoration: none;
+
+  transition: color 0.25s ease;
+}
+
+.register-login a:hover {
+  color: #C9A227;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 480px) {
+  .register-heading h1 {
+    font-size: 24px;
+  }
+
+  .register-heading p {
+    font-size: 12px;
+  }
+
+  .register-terms {
+    font-size: 10px;
+  }
+
+  .register-login {
+    font-size: 12px;
+  }
+}
+
+
+/* =========================
+   SUCCESS MESSAGE
+========================= */
+
+.register-success {
+  margin: -5px 0 0;
+  color: #24834A;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* =========================
+   DISABLED BUTTONS
+========================= */
+
+.register-submit:disabled,
+.register-google-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
